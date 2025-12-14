@@ -1,0 +1,352 @@
+/*========== Estils Generals ==========*/
+body {
+    background-color: #2C2F33;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+main {
+    max-width: 900px;
+    margin: 90px auto;
+}
+
+/*========== Menú principal ==========*/
+.menu {
+    background-color: #151515;
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    border-radius: 40px;
+}
+
+.logo {
+    margin-right: auto;
+}
+
+.logo img {
+    height: 60px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    margin-left: auto;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #7289DA;
+}
+
+/*========== Submenu ==========*/
+.nav-links li {
+    position: relative;
+}
+
+.nav-links li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #23272A;
+    padding: 5px 0;
+    margin: 0;
+    border-radius: 8px;
+    min-width: 200px;
+    z-index: 100;
+    list-style: none;
+}
+
+.nav-links li.submenu:hover ul {
+    display: block;
+}
+
+.nav-links li ul li {
+    padding: 8px 15px;
+}
+
+.nav-links li ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+}
+
+.nav-links li ul li a:hover {
+    color: #7289DA;
+}
+
+
+
+
+                                        /*========== index.html ==========*/
+
+/* Banner gran amb bordes arrodonits */
+.banner-inici-banner-complet {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.banner-inici-banner-complet img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: inherit; /* Aplica el border-radius del contenedor */
+}
+
+.banner-text-inici {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+
+/* Benvinguda centrada */
+.benvinguda {
+    text-align: center;
+    padding: 30px;
+}
+
+.benvinguda-img {
+    display: inline-block;
+    width: 250px;
+}
+
+.benvinguda-img img {
+    width: 200px;
+    height: auto;
+    border-radius: 15px;
+}
+
+.benvinguda h2 {
+    margin-bottom: 10px;
+}
+
+.benvinguda p {
+    color: #CCCCCC;
+}
+
+/* Logo més petit */
+.logo img {
+    height: 50px;
+    width: auto;
+}
+
+/* Categories resumides amb rectangles més grans i enllaços clicables */
+.categories-resumides {
+    text-align: center;
+    padding: 20px;
+}
+
+.categories-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.categoria-resum {
+    display: block;
+    background-color: #1E1F22;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    width: 70%;
+    font-size: 18px;
+    transition: background-color 0.3s;
+}
+
+.categoria-resum:hover {
+    background-color: #2C2F33;
+}
+
+
+
+
+
+
+
+
+
+
+
+                                        
+                                        /*==========productes.html==========*/
+
+
+/* Targetes horitzontals */
+.targeta {
+    display: flex; /* imatge i text alineats */
+    align-items: center;
+    background-color: #23272A;
+    border-radius: 15px;
+    margin-bottom: 50px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    gap: 20px; /* espai entre imatge i text */
+}
+
+/* Imatge de la targeta */
+.targeta img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Contenidor del text */
+.text-targeta h2 {
+    color: #7289DA;
+    margin: 0 0 10px 0; /* top 0, bottom 10px */
+}
+
+.text-targeta p {
+    color: #DCDDDE;
+    line-height: 1.5;
+}
+
+/* Enllaços de targeta sense estil predeterminat */
+.targeta-link {
+    text-decoration: none; /* elimina subratllat */
+    color: inherit;         /* conserva colors del text */
+    display: block;         /* tota la targeta és clicable */
+}
+
+    
+
+
+
+
+                                        /*==========contacte.html==========*/
+
+/* Formulari de contacte */
+.formulari-contacte {
+    background-color: #23272A;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.3);
+}
+
+/* Treu els borders dels fieldset i espai inferior */
+.formulari-contacte fieldset {
+    border: none;
+    margin-bottom: 20px;
+}
+
+/* Títol del fieldset */
+.formulari-contacte legend {
+    color: #7289DA;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Labels */
+.formulari-contacte label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Inputs i textarea */
+.formulari-contacte input,
+.formulari-contacte textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #2C2F33;
+    color: white;
+}
+
+.formulari-contacte input:focus,
+.formulari-contacte textarea:focus {
+    outline: 2px solid #7289DA;
+}
+
+/* RGPD - text normal */
+.formulari-contacte .rgpd label {
+    font-weight: normal;
+}
+
+/* Botó d'enviar */
+.formulari-contacte button {
+    background-color: #7289DA;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.formulari-contacte button:hover {
+    background-color: #5b6eae;
+}
+
+
+
+
+
+
+
+
+
+
+                                        /*==========Sobre_Nosaltres.html==========*/
+
+/* Contenidor principal */
+.sobre-nosaltres {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Títol principal */
+.sobre-nosaltres h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Logo centrada */
+.sobre-nosaltres-logo {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.sobre-nosaltres-logo img {
+    width: 200px;
+    height: auto; /* manté proporció */
+}
+
+/* Subtítols */
+.sobre-nosaltres h2 {
+    margin-top: 30px;
+    color: #7289DA;
+}
+
+/* Pàrraf */
+.sobre-nosaltres p {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+/* Llista */
+.sobre-nosaltres ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.sobre-nosaltres li {
+    margin-bottom: 8px;
+}
